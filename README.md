@@ -7,3 +7,8 @@ De game volgt Lucia Caminos en Jason Duval, een koppel dat in de criminele werel
 Samen proberen ze rond te komen, maar elke klus brengt hen dieper in de problemen.
 Naast de stad verken je ook moerassen, eilanden en kleine plattelandsdorpjes.
 In deze wiki vind je wie wie is, en waar alles zich afspeelt.
+
+## Inhoud
+
+- [Personages](docs/personages.md)
+- [Locaties](docs/locaties.md)
